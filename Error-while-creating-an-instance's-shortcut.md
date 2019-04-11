@@ -1,0 +1,10 @@
+In some cases it can happen that the launcher is not able to create the link of the instance on your desktop. This may be caused by quite a lot of factors.
+
+Internally the launcher uses the powershell (on Windows) and the default terminal (on MacOS and Linux).
+
+Windows
+To be able to work correctly, the PowerShell must be installed on the system. The PowerShell is supported from Windows 7 SP1 onwards so if you have an older version of Windows, you might not be able to use this feature.
+
+For a complete list of supported systems, [here](#)
+
+If you are sure your operating system meets the above requirements but still doesn't work, please refer to [this](#)
