@@ -1,4 +1,5 @@
 
+
 <h2>Welcome to Westgate Studios</h2>
 	<p>These terms and conditions outline the rules and regulations for the use of Westgate Studios's Website.</p> <br /> 
 	<span style="text-transform: capitalize;"> Westgate Studios</span> is located at:<br /> 
@@ -37,12 +38,12 @@
 		<li>Certain parts of this website offer the opportunity for users to post and exchange opinions, information,
 		material and data ('Comments') in areas of the website. Westgate Studios does not screen, edit, publish
 		or review Comments prior to their appearance on the website and Comments do not reflect the views or
-		opinions ofWestgate Studios, its agents or affiliates. Comments reflect the view and opinion of the
-		person who posts such view or opinion. To the extent permitted by applicable laws Westgate Studiosshall
+		opinions of Westgate Studios, its agents or affiliates. Comments reflect the view and opinion of the
+		person who posts such view or opinion. To the extent permitted by applicable laws Westgate Studios shall
 		not be responsible or liable for the Comments or for any loss cost, liability, damages or expenses caused
 		and or suffered as a result of any use of and/or posting of and/or appearance of the Comments on this
 		website.</li>
-		<li>Westgate Studiosreserves the right to monitor all Comments and to remove any Comments which it considers
+		<li>Westgate Studios reserves the right to monitor all Comments and to remove any Comments which it considers
 		in its absolute discretion to be inappropriate, offensive or otherwise in breach of these Terms and Conditions.</li>
 		<li>You warrant and represent that:
 			<ol>
@@ -100,20 +101,16 @@
 	the visibility associated with the hyperlink outweighs the absence of Westgate Studios; and (d) where the
 	link is in the context of general resource information or is otherwise consistent with editorial content
 	in a newsletter or similar product furthering the mission of the organization.</p>
-
 	<p>These organizations may link to our home page, to publications or to other Web site information so long as
 	the link: (a) is not in any way misleading; (b) does not falsely imply sponsorship, endorsement or approval
 	of the linking party and it products or services; and (c) fits within the context of the linking party's
 	site.</p>
-
 	<p>If you are among the organizations listed in paragraph 2 above and are interested in linking to our website,
 	you must notify us by sending an e-mail to <a href="mailto:nanobugxl@gmail.com" title="send an email to nanobugxl@gmail.com">nanobugxl@gmail.com</a>.
 	Please include your name, your organization name, contact information (such as a phone number and/or e-mail
 	address) as well as the URL of your site, a list of any URLs from which you intend to link to our Web site,
 	and a list of the URL(s) on our site to which you would like to link. Allow 2-3 weeks for a response.</p>
-
 	<p>Approved organizations may hyperlink to our Web site as follows:</p>
-
 	<ol>
 		<li>By use of our corporate name; or</li>
 		<li>By use of the uniform resource locator (Web address) being linked to; or</li>
